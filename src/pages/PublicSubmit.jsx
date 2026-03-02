@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { Container, TextField, Button, Box, Paper, Typography, Alert, Grid } from '@mui/material'
 import axios from 'axios'
 import { API_ENDPOINTS } from '../config/api'
-
+import { Link } from 'react-router-dom'
 const CLOUDINARY_URL = 'https://api.cloudinary.com/v1_1';
 
 export default function PublicSubmit(){
@@ -112,6 +112,7 @@ export default function PublicSubmit(){
           </Grid>
             <Grid item xs={12}><Button fullWidth variant="contained" onClick={submit} disabled={uploading} sx={{ background:'#000' }}>{uploading ? 'Uploading...' : 'Submit'}</Button></Grid>
         </Grid>
+        <Button variant="outlined" sx={{ mt:2, width:'100%' }} component={Link} to="/login">Admin Login</Button>
       </Paper>
     </Container>
   )

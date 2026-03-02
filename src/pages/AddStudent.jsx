@@ -177,6 +177,18 @@ export default function AddStudent(){
         </Grid>
       </Paper>
 
+      {/* Small Login Button bottom right */}
+      <Box sx={{ position: 'fixed', bottom: 24, right: 24, zIndex: 9999 }}>
+        <Button
+          variant="outlined"
+          size="small"
+          sx={{ borderRadius: 20, fontSize: '0.8rem', px: 2, boxShadow: 2 }}
+          href="/login"
+        >
+          Login
+        </Button>
+      </Box>
+
       <Paper elevation={3} sx={{ p:4, borderRadius:2, border:'1px solid #ddd' }}>
         <Box sx={{ display:'flex', alignItems:'center', gap:1, mb:3 }}>
           <Search sx={{ color:'#000' }} />

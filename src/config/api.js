@@ -1,5 +1,5 @@
 // API Base URL constant
-export const API_BASE_URL = 'http://localhost:5000/api';
+export const API_BASE_URL = 'https://student-panel-backend.vercel.app/api';
 
 // Endpoints
 export const API_ENDPOINTS = {

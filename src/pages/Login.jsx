@@ -6,8 +6,8 @@ import { useNavigate } from 'react-router-dom'
 import { API_ENDPOINTS } from '../config/api'
 
 export default function Login(){
-  const [email,setEmail]=useState('admin@example.com')
-  const [password,setPassword]=useState('Admin@123')
+  const [email,setEmail]=useState('')
+  const [password,setPassword]=useState('')
   const [err,setErr]=useState('')
   const [loading,setLoading]=useState(false)
   const nav = useNavigate()
